@@ -20,7 +20,7 @@ export async function generateMetadata(): Promise<Metadata> {
       description,
       type: "website",
       url: origin,
-      images: [{ url: `${origin}/og.png`, width: 1731, height: 909, alt: "船智协同 AI 平台运营安全中心" }],
+      images: [{ url: `${origin}/og.png`, width: 1731, height: 909, alt: "平台运营安全中心｜船智协同 AI 平台" }],
     },
     twitter: { card: "summary_large_image", title, description, images: [`${origin}/og.png`] },
   };
