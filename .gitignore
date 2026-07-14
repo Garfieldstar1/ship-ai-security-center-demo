@@ -37,6 +37,9 @@ yarn-error.log*
 # typescript
 next-env.d.ts
 /dist/
+/dist-pages/
+/.sites-*.tar.gz
+/.sites-stage-*/
 /.wrangler/
 /outputs/
 /work/
